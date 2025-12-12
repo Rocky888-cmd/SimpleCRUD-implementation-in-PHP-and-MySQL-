@@ -36,22 +36,24 @@ A simple, fully functional CRUD (Create, Read, Update, Delete) web application b
 ## 📁 Project Structure
 
 ```
-SIMPLECRUDPHP_SQL/
-├── database/
-│   └── config.php          # Database connection settings
-├── includes/
-│   ├── header.php          # Common page header
-│   └── footer.php          # Common page footer
-├── css/
-│   └── style.css           # Custom styles
-├── js/
-│   └── script.js           # JavaScript functions
-├── index.php               # Main page - List all products
-├── create.php              # Add new product form
-├── edit.php                # Edit existing product
-├── view.php                # View single product details
-├── delete.php              # Delete product handler
-└── README.md               # This documentation file
+## Project Structure
+
+- **SIMPLECRUDPHP_SQL/**
+  - **database/**
+    - config.php (Database connection settings)
+  - **includes/**
+    - header.php (Common page header)
+    - footer.php (Common page footer)
+  - **css/**
+    - style.css (Custom styles)
+  - **js/**
+    - script.js (JavaScript functions)
+  - **index.php** (Main page - List all products)
+  - **create.php** (Add new product form)
+  - **edit.php** (Edit existing product)
+  - **view.php** (View single product details)
+  - **delete.php** (Delete product handler)
+  - **README.md** (This documentation file)
 ```
 
 ## ⚡ Quick Setup
